@@ -1,0 +1,715 @@
+{
+  "book_title": "Maths Mela - Class 3",
+  "description": "Knowledge base with 3 MCQs and 3 progressive hints per concept for adaptive learning app (like NCERT PITARA)",
+  "total_chapters": 14,
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "chapter_title": "What’s in a Name?",
+      "concepts": [
+        {
+          "concept_id": "ch1_c1",
+          "concept_name": "Counting using marks (Tally marks)",
+          "mcqs": [
+            {
+              "id": 1,
+              "question": "Deba and Deep wanted to count cows without numbers. What did their friend suggest?",
+              "options": ["Use stones", "Make marks on the wall for each cow", "Count loudly", "Draw pictures of cows"],
+              "correct_answer": "Make marks on the wall for each cow",
+              "hints": [
+                "Think about what is easy to do quickly when cows are going out and coming back.",
+                "They needed something they could add when cows leave and remove when cows return.",
+                "The friend told them to make a ______ on the wall for every cow that goes out."
+              ]
+            },
+            {
+              "id": 2,
+              "question": "If there are 7 marks on the wall when cows go out and only 2 marks are left when they return, how many cows are missing?",
+              "options": ["2", "5", "7", "9"],
+              "correct_answer": "5",
+              "hints": [
+                "They struck out one mark for every cow that came back.",
+                "If 7 cows went out and only some marks are left, how many cows came back?",
+                "7 marks − 2 marks left = ___ cows missing."
+              ]
+            },
+            {
+              "id": 3,
+              "question": "Why did Deba and Deep get worried when 2 marks were still left on the wall?",
+              "options": ["They thought they had extra cows", "They couldn’t find the missing cows", "They didn’t know how to count", "The wall was dirty"],
+              "correct_answer": "They couldn’t find the missing cows",
+              "hints": [
+                "They had struck out marks for every cow that returned.",
+                "If marks are still left, it means some cows have not come back.",
+                "They went searching because some cows were missing."
+              ]
+            }
+          ]
+        },
+        {
+          "concept_id": "ch1_c2",
+          "concept_name": "Comparing names by number of letters",
+          "mcqs": [
+            {
+              "id": 1,
+              "question": "Which animal has the longest name?",
+              "options": ["cat", "elephant", "dog", "rat"],
+              "correct_answer": "elephant",
+              "hints": [
+                "Count the letters in each word carefully.",
+                "Which word has the highest number of letters?",
+                "e-l-e-p-h-a-n-t has how many letters?"
+              ]
+            },
+            {
+              "id": 2,
+              "question": "If 'Mahesh' has 6 letters and 'Kartik' has 6 letters, what can you say?",
+              "options": ["Mahesh has a longer name", "Kartik has a longer name", "Both have the same number of letters", "We cannot compare"],
+              "correct_answer": "Both have the same number of letters",
+              "hints": [
+                "Count the letters in both names.",
+                "Are the number of letters equal?",
+                "Both names have ___ letters."
+              ]
+            },
+            {
+              "id": 3,
+              "question": "Which of these has the shortest name?",
+              "options": ["crocodile", "cat", "elephant", "monkey"],
+              "correct_answer": "cat",
+              "hints": [
+                "Count letters in all options.",
+                "Which word has the least number of letters?",
+                "c-a-t has only ___ letters."
+              ]
+            }
+          ]
+        },
+        {
+          "concept_id": "ch1_c3",
+          "concept_name": "Grouping objects by properties",
+          "mcqs": [
+            {
+              "id": 1,
+              "question": "Which group can TV, Fan, and Lamp belong to?",
+              "options": ["Things that eat food", "Things that need electricity", "Things we wear", "Things we eat"],
+              "correct_answer": "Things that need electricity",
+              "hints": [
+                "Think about what is common between these objects.",
+                "Do they need something to work?",
+                "TV, Fan and Lamp need ______ to work."
+              ]
+            },
+            {
+              "id": 2,
+              "question": "If we group objects into 'Things that eat food' and 'Things that don’t eat food', where does a chair belong?",
+              "options": ["Things that eat food", "Things that don’t eat food", "Both groups", "Cannot be grouped"],
+              "correct_answer": "Things that don’t eat food",
+              "hints": [
+                "Does a chair eat food?",
+                "Chairs are non-living things.",
+                "Only living things eat food."
+              ]
+            },
+            {
+              "id": 3,
+              "question": "Why do we group objects?",
+              "options": ["To make them look beautiful", "To understand things better by finding what is common", "To throw them away", "To count them only"],
+              "correct_answer": "To understand things better by finding what is common",
+              "hints": [
+                "Grouping helps us organize things.",
+                "We put similar things together.",
+                "It makes it easier to understand and remember."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_number": 2,
+      "chapter_title": "Toy Joy",
+      "concepts": [
+        {
+          "concept_id": "ch2_c1",
+          "concept_name": "Identifying 3D Shapes (Cube, Cuboid, Cone, Cylinder)",
+          "mcqs": [
+            {
+              "id": 1,
+              "question": "Which shape has 6 square faces?",
+              "options": ["Cone", "Cube", "Cylinder", "Cuboid"],
+              "correct_answer": "Cube",
+              "hints": [
+                "Think about a dice or a Rubik's cube.",
+                "How many faces does it have?",
+                "All faces of a cube are ______ in shape."
+              ]
+            },
+            {
+              "id": 2,
+              "question": "Which shape has one curved face and two flat circular faces?",
+              "options": ["Cube", "Cone", "Cylinder", "Sphere"],
+              "correct_answer": "Cylinder",
+              "hints": [
+                "Think about a pipe or a battery.",
+                "It has circular ends.",
+                "It has one ______ face in the middle."
+              ]
+            },
+            {
+              "id": 3,
+              "question": "Which shape has only one vertex (corner)?",
+              "options": ["Cube", "Cuboid", "Cone", "Cylinder"],
+              "correct_answer": "Cone",
+              "hints": [
+                "Think about an ice cream cone.",
+                "It has a pointed top.",
+                "A cone has only ___ vertex."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_number": 3,
+      "chapter_title": "Double Century",
+      "concepts": [
+        {
+          "concept_id": "ch3_c1",
+          "concept_name": "Understanding Numbers up to 200+",
+          "mcqs": [
+            {
+              "id": 1,
+              "question": "What comes just after 199?",
+              "options": ["198", "200", "201", "190"],
+              "correct_answer": "200",
+              "hints": [
+                "Think about what comes after 99.",
+                "199 + 1 = ?",
+                "The next number after 199 is ______."
+              ]
+            },
+            {
+              "id": 2,
+              "question": "How many tens are there in 150?",
+              "options": ["1", "5", "15", "150"],
+              "correct_answer": "15",
+              "hints": [
+                "150 = 100 + 50",
+                "50 has how many tens?",
+                "100 has 10 tens and 50 has ___ tens."
+              ]
+            },
+            {
+              "id": 3,
+              "question": "Which number is greater: 145 or 154?",
+              "options": ["145", "154", "Both are equal", "Cannot say"],
+              "correct_answer": "154",
+              "hints": [
+                "Compare the tens place first.",
+                "Both have 1 hundred. Now compare tens.",
+                "154 has more tens than 145."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_number": 4,
+      "chapter_title": "Vacation with My Nani Maa",
+      "concepts": [
+        {
+          "concept_id": "ch4_c1",
+          "concept_name": "Addition and Subtraction (2-digit numbers)",
+          "mcqs": [
+            {
+              "id": 1,
+              "question": "Nandini had 15 stamps. Nani Maa gave her 7 more. How many stamps does she have now?",
+              "options": ["8", "22", "21", "15"],
+              "correct_answer": "22",
+              "hints": [
+                "She already had some stamps.",
+                "She got 7 more stamps.",
+                "15 + 7 = ?"
+              ]
+            },
+            {
+              "id": 2,
+              "question": "They had 52 stamps. 37 stamps had faces of famous people. How many stamps had pictures of monuments?",
+              "options": ["15", "89", "37", "52"],
+              "correct_answer": "15",
+              "hints": [
+                "Total stamps = 52",
+                "Stamps with faces = 37",
+                "52 − 37 = ?"
+              ]
+            },
+            {
+              "id": 3,
+              "question": "Chirag collected 85 apples and Nandini collected 67 apples. How many apples did they collect together?",
+              "options": ["18", "152", "148", "22"],
+              "correct_answer": "152",
+              "hints": [
+                "Add both collections.",
+                "85 + 67 = ?",
+                "You can add tens first: 80 + 60 = 140"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_number": 5,
+      "chapter_title": "Fun with Shapes",
+      "concepts": [
+        {
+          "concept_id": "ch5_c1",
+          "concept_name": "2D and 3D Shapes & Symmetry",
+          "mcqs": [
+            {
+              "id": 1,
+              "question": "Which shape has 4 equal sides and 4 corners?",
+              "options": ["Rectangle", "Triangle", "Square", "Circle"],
+              "correct_answer": "Square",
+              "hints": [
+                "All sides should be equal.",
+                "It has 4 corners.",
+                "A square is a special type of ______."
+              ]
+            },
+            {
+              "id": 2,
+              "question": "Which shape has only curved edges?",
+              "options": ["Square", "Triangle", "Rectangle", "Circle"],
+              "correct_answer": "Circle",
+              "hints": [
+                "Think about shapes with no straight lines.",
+                "A circle has only one edge.",
+                "The edge of a circle is ______."
+              ]
+            },
+            {
+              "id": 3,
+              "question": "If you fold a shape and both halves match exactly, the shape is called:",
+              "options": ["Big", "Symmetrical", "Small", "Round"],
+              "correct_answer": "Symmetrical",
+              "hints": [
+                "Think about folding a paper in half.",
+                "Both sides should look exactly the same.",
+                "A square and a circle are examples of ______ shapes."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_number": 6,
+      "chapter_title": "House of Hundreds - I",
+      "concepts": [
+        {
+          "concept_id": "ch6_c1",
+          "concept_name": "Understanding 3-digit numbers and Place Value",
+          "mcqs": [
+            {
+              "id": 1,
+              "question": "In the number 245, what does the digit 4 represent?",
+              "options": ["4 ones", "4 tens", "4 hundreds", "40 tens"],
+              "correct_answer": "4 tens",
+              "hints": [
+                "Write the number in place value chart.",
+                "Hundreds | Tens | Ones",
+                "2 is in hundreds, 4 is in ______ place."
+              ]
+            },
+            {
+              "id": 2,
+              "question": "What is 100 more than 350?",
+              "options": ["360", "450", "351", "250"],
+              "correct_answer": "450",
+              "hints": [
+                "Adding 100 increases the hundreds place by 1.",
+                "350 + 100 = ?",
+                "The hundreds digit increases by ______."
+              ]
+            },
+            {
+              "id": 3,
+              "question": "Which number comes between 289 and 291?",
+              "options": ["288", "290", "292", "280"],
+              "correct_answer": "290",
+              "hints": [
+                "What comes after 289?",
+                "289, ___, 291",
+                "The number between them is ______."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_number": 7,
+      "chapter_title": "Raksha Bandhan",
+      "concepts": [
+        {
+          "concept_id": "ch7_c1",
+          "concept_name": "Introduction to Multiplication (as repeated addition)",
+          "mcqs": [
+            {
+              "id": 1,
+              "question": "If one Rakhi needs 4 beads, how many beads are needed for 5 Rakhis?",
+              "options": ["9", "20", "4", "5"],
+              "correct_answer": "20",
+              "hints": [
+                "This is repeated addition.",
+                "4 + 4 + 4 + 4 + 4 = ?",
+                "5 times 4 = ?"
+              ]
+            },
+            {
+              "id": 2,
+              "question": "6 boxes have 3 laddoos each. How many laddoos are there in total?",
+              "options": ["9", "18", "3", "6"],
+              "correct_answer": "18",
+              "hints": [
+                "Add 3 six times.",
+                "3 + 3 + 3 + 3 + 3 + 3 = ?",
+                "This can also be written as 6 × 3 = ?"
+              ]
+            },
+            {
+              "id": 3,
+              "question": "Which of the following shows repeated addition?",
+              "options": ["5 + 3", "4 × 3", "2 + 2 + 2 + 2", "10 − 4"],
+              "correct_answer": "2 + 2 + 2 + 2",
+              "hints": [
+                "Repeated addition means adding the same number again and again.",
+                "Look for the same number being added multiple times.",
+                "Which option shows the same number added many times?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_number": 8,
+      "chapter_title": "Fair Share",
+      "concepts": [
+        {
+          "concept_id": "ch8_c1",
+          "concept_name": "Introduction to Division (Sharing equally)",
+          "mcqs": [
+            {
+              "id": 1,
+              "question": "18 laddoos are shared equally among 9 people. How many does each get?",
+              "options": ["2", "9", "18", "27"],
+              "correct_answer": "2",
+              "hints": [
+                "We are sharing equally.",
+                "18 ÷ 9 = ?",
+                "Each person gets the same number."
+              ]
+            },
+            {
+              "id": 2,
+              "question": "20 kaju katlis are shared equally among 5 people. How many does each get?",
+              "options": ["4", "5", "20", "100"],
+              "correct_answer": "4",
+              "hints": [
+                "Divide 20 by 5.",
+                "You can subtract 5 repeatedly from 20.",
+                "20 ÷ 5 = ?"
+              ]
+            },
+            {
+              "id": 3,
+              "question": "When we share things equally, we are doing:",
+              "options": ["Addition", "Subtraction", "Multiplication", "Division"],
+              "correct_answer": "Division",
+              "hints": [
+                "Think about sharing sweets equally.",
+                "We give the same amount to everyone.",
+                "This process is called ______."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_number": 9,
+      "chapter_title": "House of Hundreds - II",
+      "concepts": [
+        {
+          "concept_id": "ch9_c1",
+          "concept_name": "Comparing and Ordering 3-digit numbers",
+          "mcqs": [
+            {
+              "id": 1,
+              "question": "Which number is greater: 329 or 392?",
+              "options": ["329", "392", "Both are equal", "Cannot compare"],
+              "correct_answer": "392",
+              "hints": [
+                "Compare hundreds place first.",
+                "Both have 3 hundreds. Now compare tens.",
+                "392 has more tens."
+              ]
+            },
+            {
+              "id": 2,
+              "question": "Arrange in ascending order: 245, 254, 425",
+              "options": ["245, 254, 425", "254, 245, 425", "425, 254, 245", "245, 425, 254"],
+              "correct_answer": "245, 254, 425",
+              "hints": [
+                "Ascending order means smallest to largest.",
+                "Compare hundreds place first.",
+                "245 is the smallest."
+              ]
+            },
+            {
+              "id": 3,
+              "question": "Which number is just before 400?",
+              "options": ["399", "401", "390", "410"],
+              "correct_answer": "399",
+              "hints": [
+                "What comes just before 400?",
+                "400 − 1 = ?",
+                "The number before 400 is ______."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_number": 10,
+      "chapter_title": "Fun at Class Party!",
+      "concepts": [
+        {
+          "concept_id": "ch10_c1",
+          "concept_name": "Measurement of Length (Non-standard & Standard units)",
+          "mcqs": [
+            {
+              "id": 1,
+              "question": "Which is a better way to measure the length of a table?",
+              "options": ["Using handspan", "Using a metre rope", "Using footsteps", "Guessing"],
+              "correct_answer": "Using a metre rope",
+              "hints": [
+                "Handspan and footsteps can be different for different people.",
+                "We need a standard unit.",
+                "Metre is a standard unit of length."
+              ]
+            },
+            {
+              "id": 2,
+              "question": "If your handspan is smaller than your friend’s, whose measurement will be more for the same table?",
+              "options": ["Yours", "Your friend’s", "Both will be same", "Cannot say"],
+              "correct_answer": "Your friend’s",
+              "hints": [
+                "Bigger handspan means fewer handspans needed.",
+                "Smaller handspan means more handspans needed.",
+                "Your friend’s handspan is bigger, so his number will be ______."
+              ]
+            },
+            {
+              "id": 3,
+              "question": "Which unit is used to measure long distances like from one city to another?",
+              "options": ["Centimetre", "Metre", "Kilometre", "Handspan"],
+              "correct_answer": "Kilometre",
+              "hints": [
+                "Think about distance between two cities.",
+                "Metre is used for shorter lengths.",
+                "We use ______ for long distances."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_number": 11,
+      "chapter_title": "Filling and Lifting",
+      "concepts": [
+        {
+          "concept_id": "ch11_c1",
+          "concept_name": "Measurement of Capacity and Weight",
+          "mcqs": [
+            {
+              "id": 1,
+              "question": "Which container can hold the most water?",
+              "options": ["A glass", "A jug", "A bucket", "A spoon"],
+              "correct_answer": "A bucket",
+              "hints": [
+                "Think about the size of each container.",
+                "Which one is the biggest?",
+                "A bucket can hold much more than a glass or jug."
+              ]
+            },
+            {
+              "id": 2,
+              "question": "If 4 glasses of water fill 1 jug, how many glasses will fill 2 jugs?",
+              "options": ["4", "6", "8", "2"],
+              "correct_answer": "8",
+              "hints": [
+                "1 jug = 4 glasses",
+                "2 jugs = ? glasses",
+                "4 + 4 = 8"
+              ]
+            },
+            {
+              "id": 3,
+              "question": "Which unit is used to measure weight of vegetables in the market?",
+              "options": ["Litre", "Kilogram", "Metre", "Minute"],
+              "correct_answer": "Kilogram",
+              "hints": [
+                "Think about what shopkeepers use to weigh vegetables.",
+                "Litre is for liquids.",
+                "Weight is measured in ______."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_number": 12,
+      "chapter_title": "Give and Take",
+      "concepts": [
+        {
+          "concept_id": "ch12_c1",
+          "concept_name": "Addition and Subtraction with Money",
+          "mcqs": [
+            {
+              "id": 1,
+              "question": "Peter uncle had ₹465 in the morning. By afternoon he had ₹756. How much did he earn?",
+              "options": ["₹291", "₹1221", "₹465", "₹300"],
+              "correct_answer": "₹291",
+              "hints": [
+                "Subtract morning amount from afternoon amount.",
+                "756 − 465 = ?",
+                "He earned the difference."
+              ]
+            },
+            {
+              "id": 2,
+              "question": "Reena gave ₹500 to buy groceries worth ₹209. How much money should Peter uncle return to Reena?",
+              "options": ["₹209", "₹291", "₹500", "₹709"],
+              "correct_answer": "₹291",
+              "hints": [
+                "Subtract the cost from the money given.",
+                "500 − 209 = ?",
+                "This is the money to be returned."
+              ]
+            },
+            {
+              "id": 3,
+              "question": "Which note has the highest value among these?",
+              "options": ["₹100", "₹50", "₹500", "₹10"],
+              "correct_answer": "₹500",
+              "hints": [
+                "Compare the numbers on the notes.",
+                "Which number is the biggest?",
+                "₹___ has the highest value."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_number": 13,
+      "chapter_title": "Time Goes On",
+      "concepts": [
+        {
+          "concept_id": "ch13_c1",
+          "concept_name": "Reading Calendar and Understanding Time",
+          "mcqs": [
+            {
+              "id": 1,
+              "question": "How many days are there usually in the month of July?",
+              "options": ["28", "29", "30", "31"],
+              "correct_answer": "31",
+              "hints": [
+                "Remember the rhyme: 30 days have September...",
+                "July is one of the months with 31 days.",
+                "Most months have either 30 or ___ days."
+              ]
+            },
+            {
+              "id": 2,
+              "question": "If today is Monday, what day will it be after 7 days?",
+              "options": ["Sunday", "Monday", "Tuesday", "Saturday"],
+              "correct_answer": "Monday",
+              "hints": [
+                "7 days make one week.",
+                "After 7 days, the day repeats.",
+                "Today Monday → After 7 days = ______"
+              ]
+            },
+            {
+              "id": 3,
+              "question": "How many minutes are there in one hour?",
+              "options": ["24", "60", "100", "12"],
+              "correct_answer": "60",
+              "hints": [
+                "Think about the minute hand of a clock.",
+                "It goes around once in one hour.",
+                "There are ___ minutes in 1 hour."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_number": 14,
+      "chapter_title": "The Surajkund Fair",
+      "concepts": [
+        {
+          "concept_id": "ch14_c1",
+          "concept_name": "Symmetry and Maps",
+          "mcqs": [
+            {
+              "id": 1,
+              "question": "If a shape can be folded into two identical halves, it is called:",
+              "options": ["Big", "Symmetrical", "Round", "Heavy"],
+              "correct_answer": "Symmetrical",
+              "hints": [
+                "Think about folding a paper.",
+                "Both halves should match exactly.",
+                "A butterfly and a heart are ______ shapes."
+              ]
+            },
+            {
+              "id": 2,
+              "question": "If you are facing North and turn right, which direction will you face?",
+              "options": ["North", "South", "East", "West"],
+              "correct_answer": "East",
+              "hints": [
+                "Remember the directions: North, East, South, West.",
+                "Turning right from North takes you to ______.",
+                "Clockwise from North is East."
+              ]
+            },
+            {
+              "id": 3,
+              "question": "Which of these shapes is symmetrical?",
+              "options": ["A leaf with different sides", "A circle", "A torn paper", "A zigzag line"],
+              "correct_answer": "A circle",
+              "hints": [
+                "A symmetrical shape has matching halves.",
+                "You can draw a line through the middle and both sides look the same.",
+                "Which shape looks the same on both sides?"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
